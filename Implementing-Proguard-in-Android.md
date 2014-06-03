@@ -35,7 +35,7 @@ For more info [refer documentation](http://developer.android.com/tools/help/prog
 
 **Whats the meaning of the line I just enabled in  `project.properties` file? what if I add only `proguard.config=proguard-project.txt` will this still work?**
 
-When you uncomment the line in project.properties file you all telling proguard the rules to be followed while obfuscation. 
+When you uncomment this line in project.properties file you all telling proguard, the rules to be followed while obfuscation. 
 Now `proguard.config=${sdk.dir}/tools/proguard/proguard-android.txt:proguard-project.txt` implies that rules that should be followed are referenced in two files. First, ${sdk.dir}/tools/proguard/proguard-android.txt i.e. default android proguard rules defined in Android sdk itself <sup>You can check the file inside your Android sdk folder</sup> . And second, inside your project directory. 
 
     Yes, only `proguard.config=proguard-project.txt` will also work if you define all the project rules in that file.  
@@ -58,7 +58,7 @@ For eg:- `-libraryjars libs\gson-2.1.jar`
 
 **How to build obfuscated build in Eclipse?**
 
-Once you have defined your project rules in you proguard-project.txt file you are ready to export obfuscated apk build.
+Once you have defined your project rules in your proguard-project.txt file you are ready to export obfuscated apk build.
 * Right click your project
 * Select Export.. --> Export Android application --> Browse you keystore or create new keystore.
 * Browse to the folder you want your build apk be created.
@@ -71,7 +71,7 @@ For more info refer [this video clip](https://www.youtube.com/watch?v=qXsjTWX-l9
 
 Please check those logs properly and you will get the hint there itself. You can add the class causing trouble in `-keep` rule or you can add in `-dontwarn` rule. 
 
-> And yes, if you are responsible for the project, then you are allowed to bang your head against your wall and cry a little once in a while. JUST SAYING
+> And yes, if you are responsible for the project, then you are allowed to bang your head against the wall and cry a little once in a while. JUST SAYING
 
 
 ***
