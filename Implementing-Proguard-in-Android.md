@@ -197,5 +197,10 @@ private String title;
 private String data;
 ```
 
+***
+
+**I have added Crittercism in my project, but since after proguard obfuscation I'm unable to get proper logTraces. What should I do?**
+
+You need to add/upload mapping.txt file with your proper app version for symbolication in Crittercism site. Once added Crittercism will properly mapped the content so that you get proper log traces.
 
 [FAQ](http://proguard.sourceforge.net/#FAQ.html)
