@@ -49,9 +49,9 @@ Since Android SDK (r20 or higher) most of the android specific rule are defined 
 
 ***
 
-**I have libraries added to my project, will dis affect by building process.**
+**I have libraries added to my project, will this affect by building process.**
 
-Yes, library projec file defination has to be included in your proguard.project.txt file. 
+Yes, library project file defination has to be included in your proguard.project.txt file. 
 For eg:- `-libraryjars libs\gson-2.1.jar`
 
 ***
