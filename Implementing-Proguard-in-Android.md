@@ -204,7 +204,7 @@ private String data;
 You need to add/upload mapping.txt file with your proper app version for symbolication in Crittercism site. Once added Crittercism will properly mapped the content so that you get proper log traces.
 
 
-### Using Progaurd with ORMlite (Edits in progaurd.cfg)
+### Using Progaurd with ORMlite (Edits in proguard-project.txt)
 
 **First, add your library jars which are locted under the libs folder of the project**
 
@@ -215,17 +215,38 @@ You need to add/upload mapping.txt file with your proper app version for symboli
 
 **Then add all the db classes and/or model classes used for db operation as:**
 
-db class
+db classes:
 
    `-keep class com.icif.localdata.**`
 
    `-keepclassmembers class com.icif.localdata.** { *; } `
 
-model class
+model classes:
 
    `-keep class com.icif.model.**`
 
    `-keepclassmembers class com.icif.model.** { *; } `
+
+
+### Using Progaurd with Flurry
+
+**Add flurry library jar locted under the libs folder of our project to progaurd-project.txt**
+
+`-libraryjars libs/FlurryAnalytics-5.0.0.jar`
+
+**Also add the below code inside progaurd.cfg**
+
+`-keep class com.flurry.** { `
+	`*; `
+`}`
+
+`­-dontwarn com.flurry.**`
+
+`­-keepattributes *Annotation*,EnclosingMethod ­`
+
+`-keepclasseswithmembers class * {`
+  `public <init>(android.content.Context, android.util.AttributeSet, int);`
+ `}`
 
 
 [FAQ](http://proguard.sourceforge.net/#FAQ.html)
