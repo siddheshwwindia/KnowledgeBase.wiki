@@ -204,21 +204,26 @@ private String data;
 You need to add/upload mapping.txt file with your proper app version for symbolication in Crittercism site. Once added Crittercism will properly mapped the content so that you get proper log traces.
 
 
-**Using Progaurd with ORMlite**
+# Using Progaurd with ORMlite
 
-# First, add your library jars which are locted under the libs folder of the project
+**First, add your library jars which are locted under the libs folder of the project**
+
 -libraryjars libs/ormlite-android-4.48.jar
 -libraryjars libs/ormlite-core-4.48.jar
 
-# Then add all the db classes and/or model classes used for db operation as:
+**Then add all the db classes and/or model classes used for db operation as:**
 
-## db class
--keep class com.icif.localdata.**
--keepclassmembers class com.icif.localdata.** { *; } 
+1. db class
 
-## model class
--keep class com.icif.model.**
--keepclassmembers class com.icif.model.** { *; } 
+`-keep class com.icif.localdata.**`
+
+`-keepclassmembers class com.icif.localdata.** { *; } `
+
+2. model class
+
+`-keep class com.icif.model.**`
+
+`-keepclassmembers class com.icif.model.** { *; } `
 
 
 [FAQ](http://proguard.sourceforge.net/#FAQ.html)
